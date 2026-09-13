@@ -215,8 +215,8 @@ The IPEM  NB-IoT board maybe used in a number of projects and installations such
 
 ## Updates
 
--   26-06-30 - Boards in final test prior to going to producion, early July.
--   26-06-06 - Boards in Proto Production.  Estimated availability end of June.
+-   26-06-30 - Boards in final test prior to going to production, early September.
+-   26-06-06 - Boards in Proto Production.  Estimated availability end of June.  Delayed to due to final test and IPEM S3-AI.
 -   26-05-30 - The IPEM NB-IoT proto manufacture will be early June. Full production hopefully late June.
 -   26-05-04 - Proto Production boards stage, in preperation for the Manufacture in June 2026.
 -   26-04-22 - SIM7000G changed to SIM7070G.  This provides full compatibility but with improved specification.
