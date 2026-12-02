@@ -5,7 +5,7 @@
 
 [![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
-[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://github.com/DitroniX/DitroniX/blob/main/Files/Compare%20DitroniX%20Energy%20Monitors.png?raw=true)](https://github.com/DitroniX/DitroniX/blob/main/Compare%20Mains%20Power%20Energy%20Monitors.md)
+[![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
@@ -61,6 +61,9 @@ The SIM7070G also includes a GNSS receiver for GPS, GLONASS, Galileo and BeiDou,
 -   The accurate  **[Atmel ATM90E36](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46004-SE-M90E36A-Datasheet.pdf)**  is used for Enhanced Poly-Phase High-Performance Wide-Span Energy Metering, with fast SPI data communications to an Espressif  **ESP32-C5 MCU**.
     
 -   The board can  **safely monitor a range of mains AC circuits**, from Single phase, Split or Dual phase (such as USA), and both types of Three phase, Star and Delta. Full 50 Hz and 60 Hz.
+
+### ATM90E32 Variant
+An ATM90E32AS version of **IPEM NB=IoT** could be provided, if required.  
 
 ### SIM7070G AT Commands
 
@@ -121,7 +124,7 @@ Following in the footsteps of the original popular  [IPEM boards](https://github
 
 **IPEM NB-IoT**  connectivity allows Wi-Fi connections to 2.4GHz or 5GHz, with Bluetooth, Thread and Zigbee. In addition, you may also use the inbuilt NB-IoT GPRS SIM7070G.
 
-## [Compare Mains Power IoT Energy Monitors](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor/wiki/Compare-Mains-Power-IoT-Energy-Monitors)
+## [Compare Mains Power IoT Energy Monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 ## *Preview*
 ![PREVIEW of IPEM NB-IoT in DIN Enclosure Accessories](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20in%20DIN%20Enclosure%20(Accessories).png)
@@ -212,8 +215,8 @@ The IPEM  NB-IoT board maybe used in a number of projects and installations such
 
 ## Updates
 
--   26-06-30 - Boards in final test prior to going to producion, early July.
--   26-06-06 - Boards in Proto Production.  Estimated availability end of June.
+-   26-06-30 - Boards in final test prior to going to production, early September.
+-   26-06-06 - Boards in Proto Production.  Estimated availability end of June.  Delayed to due to final test and IPEM S3-AI.
 -   26-05-30 - The IPEM NB-IoT proto manufacture will be early June. Full production hopefully late June.
 -   26-05-04 - Proto Production boards stage, in preperation for the Manufacture in June 2026.
 -   26-04-22 - SIM7000G changed to SIM7070G.  This provides full compatibility but with improved specification.
@@ -224,7 +227,7 @@ The IPEM  NB-IoT board maybe used in a number of projects and installations such
 
 ## Preliminary Information and Spec to follow 
 
-[Feature List Comparison](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Compare-Mains-Power-IoT-Energy-Monitors)
+[Feature List Comparison](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 ### Availability
 
