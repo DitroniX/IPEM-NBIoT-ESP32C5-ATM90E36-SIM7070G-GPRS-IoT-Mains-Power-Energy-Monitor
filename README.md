@@ -181,7 +181,7 @@ All AC Mains is safely and galvanically isolated using a low voltage transformer
 
 ### Where can IPEM NB-IoT be used?
 
-The IPEM  NB-IoT board maybe used in a number of projects and installations such as:
+The IPEM  NB-IoT board may be used in a number of projects and installations such as:
 
 -   Homes
     
@@ -218,7 +218,7 @@ The IPEM  NB-IoT board maybe used in a number of projects and installations such
 -   26-06-30 - Boards in final test prior to going to production, early September.
 -   26-06-06 - Boards in Proto Production.  Estimated availability end of June.  Delayed to due to final test and IPEM S3-AI.
 -   26-05-30 - The IPEM NB-IoT proto manufacture will be early June. Full production hopefully late June.
--   26-05-04 - Proto Production boards stage, in preperation for the Manufacture in June 2026.
+-   26-05-04 - Proto Production boards stage, in preparation for the Manufacture in June 2026.
 -   26-04-22 - SIM7000G changed to SIM7070G.  This provides full compatibility but with improved specification.
 -   26-04-18 - Target Manufacture June 2026
 -   26-04-18 - Project Information Review
@@ -235,7 +235,7 @@ The IPEM  NB-IoT board maybe used in a number of projects and installations such
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
