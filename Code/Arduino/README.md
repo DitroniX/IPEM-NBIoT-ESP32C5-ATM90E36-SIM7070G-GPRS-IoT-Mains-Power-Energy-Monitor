@@ -5,9 +5,11 @@
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ADS1115 ADC Test](ADS1115_ADC_Test/) | Arduino sketches. |
+| [ADS1115 ADC Test](ADS1115_ADC_Test/) | Read and report measurements from the external ADS1115 ADC. |
 <!-- /ditronix-code-index -->
 
 ------------
