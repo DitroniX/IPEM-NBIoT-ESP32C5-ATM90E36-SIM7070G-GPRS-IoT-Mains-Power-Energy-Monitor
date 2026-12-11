@@ -3,7 +3,7 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-nb-iot/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
@@ -13,7 +13,7 @@
 
 ![IPEM NB-IoT prototype board](Datasheets%20and%20Information/IPEM%20NB-IoT%20Proto.png)
 
-[Learn more about NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/What-is-NB%E2%80%90IoT%3F)
+[Learn more about NB-IoT](https://ditronix.github.io/projects/ipem-nb-iot/What-is-NB%E2%80%90IoT.html)
 
 ![LTE-M NB-IoT ](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/LTE-M%20NB-IoT%20Logo.png)
 
@@ -22,7 +22,7 @@
 The new **IPEM NB-IoT** STEM board has arrived and in final test.
 ![IPEM NB-IoT Pre-Production](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20NB-IoT%20Proto.png)
 
-**IPEM NB-IoT**  is a self-contained, powerful ATM90E36 based, Smart Home and Industry Automation, Real-Time  [Mains Power Energy Monitor](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/What-is-NB%E2%80%90IoT%3F)  Board, and Kit. No soldering required.
+**IPEM NB-IoT**  is a self-contained, powerful ATM90E36 based, Smart Home and Industry Automation, Real-Time  [Mains Power Energy Monitor](https://ditronix.github.io/projects/ipem-nb-iot/What-is-NB%E2%80%90IoT.html)  Board, and Kit. No soldering required.
 
 **Home | Industry | Housing | Educational | Farming | Agriculture | Solar | Energy**
 
@@ -87,7 +87,7 @@ Firmware is typically developed for example, using Arduino IDE, PlatformIO (VS C
 
 The  **RS485**  port allows interfacing to other local or remote sensors and monitors.
 
-Using the  [RS485 interface](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/RS%E2%80%90485), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple  **IPEM NB-IoT**  boards, and other RS485 devices, could sit on the same multi-point network.
+Using the  [RS485 interface](https://ditronix.github.io/projects/ipem-plus/RS%E2%80%90485.html), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple  **IPEM NB-IoT**  boards, and other RS485 devices, could sit on the same multi-point network.
 
 
 ### Configuration and Functionality
@@ -102,7 +102,7 @@ Extending further, the built-in GPRS NB-IoT GSM radio opens up long range and fu
 
 ### How does the Power Energy Monitor Work?
 
-A power energy monitor is a device that safely samples the  [AC Voltage, and Current flow](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/What-is-a-Power-Energy-Monitor%3F), from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
+A power energy monitor is a device that safely samples the  [AC Voltage, and Current flow](https://ditronix.github.io/projects/ipem-nb-iot/What-is-a-Power-Energy-Monitor.html), from one, or more, electrical phases, and from this, derives a range of accurate mains power measurements which can then be used for smart metering, or energy monitoring purposes.
 
 These individual measurements can then be extrapolated into a range of useful real-time data such as total RMS Power, Active, Re-Active Power, Harmonic Power, Power Factor, Phase Angles, Frequency, etc.
 
@@ -114,9 +114,9 @@ Flexible monitoring of both AC Voltage and AC Current is important for any insta
 
 The below links go into more detail of these options.
 
-[AC Voltage Monitoring](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/AC-Mains-Voltage-Sense-Input)
+[AC Voltage Monitoring](https://ditronix.github.io/projects/ipem-nb-iot/AC-Mains-Voltage-Sense-Input.html)
 
-[AC Current Monitoring](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power-Monitoring)
+[AC Current Monitoring](https://ditronix.github.io/projects/ipem-nb-iot/AC-Current-and-Power-Monitoring.html)
 
 ### IPEM Continuity
 
@@ -248,7 +248,7 @@ Check the DitroniX website for IPEM NB-IoT board availability and compatible acc
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/ipem-nb-iot/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
