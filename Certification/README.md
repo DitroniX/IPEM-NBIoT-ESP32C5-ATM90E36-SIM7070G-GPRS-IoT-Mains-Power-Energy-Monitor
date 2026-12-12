@@ -1,9 +1,91 @@
+# IPEM NB-IoT certification documents
+
+<!-- ditronix-resource-guide -->
+
+Certification and compliance reference documents. Each PDF identifies the equipment and scope it covers.
+
+[IPEM NB-IoT documentation](https://ditronix.github.io/projects/ipem-nb-iot/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
+
+## Europe (CE)
+
+- [ESP32-C5-WROOM-1 CE Certification](ESP32-C5-WROOM-1%20CE%20Certification.pdf)
+- [SIM7070G&amp;SIM7070G-PCIE CE RED Evaluation Certificate 2020](SIM7070G%26amp%3BSIM7070G-PCIE_CE_RED%20Evaluation%20Certificate_2020.pdf)
+
+## United States (FCC)
+
+- [2.4G ESP32-C5-WROOM-1 FCC Certification](2.4G%20ESP32-C5-WROOM-1%20FCC%20Certification.pdf)
+- [5G ESP32-C5-WROOM-1 FCC Certification](5G%20ESP32-C5-WROOM-1%20FCC%20Certification.pdf)
+- [ESP32-C5-WROOM-1U FCC 2.4 G](ESP32-C5-WROOM-1U%20FCC%202.4%20G.pdf)
+- [ESP32-C5-WROOM-1U FCC 5G](ESP32-C5-WROOM-1U%20FCC%205G.pdf)
+
+## Canada (IC / ISED)
+
+- [ESP32-C5-WROOM-1 IC Certification](ESP32-C5-WROOM-1%20IC%20Certification.pdf)
+
+## Other regional documents
+
+- [ESP32-C5-WROOM-1 MIC 2412～2472MHz](ESP32-C5-WROOM-1%20MIC%202412%EF%BD%9E2472MHz.pdf)
+- [ESP32-C5-WROOM-1 MIC 2484MHz](ESP32-C5-WROOM-1%20MIC%202484MHz.pdf)
+- [ESP32-C5-WROOM-1 MIC 5G](ESP32-C5-WROOM-1%20MIC%205G.pdf)
+- [ESP32-C5-WROOM-1 SRRC Certification](ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
+- [ESP32-C5-WROOM-1U MIC 2484MHz Certification](ESP32-C5-WROOM-1U%20MIC%202484MHz%20Certification.pdf)
+- [ESP32-C5-WROOM-1U MIC 5G Certification](ESP32-C5-WROOM-1U%20MIC%205G%20Certification.pdf)
+- [ESP32-C5-WROOM-1U NCC Certification](ESP32-C5-WROOM-1U%20NCC%20Certification.pdf)
+- [ESP32-C5-WROOM-1U SRRC Certification](ESP32-C5-WROOM-1U%20SRRC%20Certification.pdf)
+- [KC Cert for ESP32-C5-WROOM-1 2025.9.29](KC%20Cert%20for%20ESP32-C5-WROOM-1_2025.9.29.pdf)
+- [SIM7020G RCM Certificate 2020](SIM7020G_RCM_Certificate_2020.pdf)
+- [SIM7070G&amp;SIM7070G-PCIE RCM Compliance Certificate 2020](SIM7070G%26amp%3BSIM7070G-PCIE_RCM_Compliance%20Certificate_2020.pdf)
+- [SIM7070G Telec 20-1492 Certificate 2020](SIM7070G_Telec_20-1492_Certificate_2020.pdf)
+- [SIM7070G Telec 20-1493 Certificate 2020](SIM7070G_Telec_20-1493_Certificate_2020.pdf)
+
+## Wireless programme and interoperability records
+
+- [ESP32-C5 modules BQB certificaiton - Qualified Product Details](ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
+- [ESP32-C5-WROOM-1U WFA](ESP32-C5-WROOM-1U%20WFA.pdf)
+
+## Other certification PDFs
+
+- [25092203-0 Espressif ESP32-C5-WROOM-1U 19 CRT](25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
+- [Critical Safety Certification](Critical%20Safety%20Certification.pdf)
+- [Environmental Compliance Declaration for Espressif Products](Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
+- [ESP32-C5-WROOM-1 ANATEL](ESP32-C5-WROOM-1%20ANATEL.pdf)
+- [ESP32-C5-WROOM-1U KCC](ESP32-C5-WROOM-1U%20KCC.pdf)
+- [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
+- [EU Declaration of Conformity for Espressif Modules and Development Boards](EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
+- [Microchip REACH Statement](Microchip_REACH_Statement.pdf)
+- [Microchip RoHS Certificate](Microchip_RoHS_Certificate.pdf)
+- [SIM7070-PCIE Series SPEC EN 20240709](SIM7070-PCIE_Series_SPEC_EN_20240709.pdf)
+- [SIM7070G&amp;SIM7070G-PCIE IC Grant 2020](SIM7070G%26amp%3BSIM7070G-PCIE_IC_Grant_2020.pdf)
+- [SIM7070G,SIM7070G-PCIE ROHS Test Report 20200114](SIM7070G%2CSIM7070G-PCIE%20ROHS%20Test%20Report_20200114.pdf)
+- [SIM7070G-HP REACH Test Report 2024](SIM7070G-HP_REACH_Test%20Report_2024.pdf)
+- [SIM7070G-HP RoHS Test Report 2024](SIM7070G-HP_RoHS_Test%20Report_2024.pdf)
+- [SIM7070G-PCIE-TT SPEC EN 20240709](SIM7070G-PCIE-TT_SPEC_EN_20240709.pdf)
+- [SIM7070G AT&amp;T Certificate 2020](SIM7070G_AT%26amp%3BT_Certificate_2020.pdf)
+- [SIM7070G AT&amp;T Certificate 20240502 NEW](SIM7070G_AT%26amp%3BT_Certificate_20240502_NEW.pdf)
+- [SIM7070G Deutsche Telekom Certificate 2021](SIM7070G_Deutsche%20Telekom_Certificate_2021.pdf)
+- [SIM7070G GCF Certificate 2024](SIM7070G_GCF%20Certificate_2024.pdf)
+- [SIM7070G GCF Certificate 2020](SIM7070G_GCF_Certificate_2020.pdf)
+- [SIM7070G Jate Certificate 2020](SIM7070G_Jate_Certificate_2020.pdf)
+- [SIM7070G PTCRB Certificate 2020](SIM7070G_PTCRB_Certificate_2020.pdf)
+- [SIM7070G REACH Test Report 2024](SIM7070G_REACH_Test%20Report_2024.pdf)
+- [SIM7070G RoHS Test Report 2024](SIM7070G_RoHS_Test%20Report_2024.pdf)
+- [SIM7070G T-mobile Certificate 2021](SIM7070G_T-mobile_Certificate_2021.pdf)
+- [SIM7070G US Cellular Certificate 2021](SIM7070G_US%20Cellular_Certificate_2021.pdf)
+- [SIM7070GSIM7070G-PCIE-REACH Test Report 20200114](SIM7070GSIM7070G-PCIE-REACH_Test%20Report_20200114.pdf)
+- [SN25C0297 Espressif ESP32-C5-WROOM-1U EU-TEC](SN25C0297_Espressif_ESP32-C5-WROOM-1U_EU-TEC.pdf)
+
+## Other reference files
+
+- [ESP32-C5 Search Results - Espressif Documentation](ESP32-C5%20Search%20Results%20-%20Espressif%20Documentation.url)
+
+## Repository notes
+
 **Certification Documentation - External**
 
 These Certification Documents pertain to the related Manufacturer MCU, covering both Wireless and Bluetooth RF Testing.
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, maybe found in the related repository pages.
 
@@ -19,26 +101,6 @@ Additional information, and other technical details on this project, maybe found
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · IPEM NB-IoT
