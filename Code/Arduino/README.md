@@ -1,5 +1,12 @@
 # IPEM NBIoT | ESP32C5 ATM90E36 SIM7070G GPRS IoT Mains Power Energy Monitor
 
+## Reference documents
+
+- [CT clamps](https://ditronix.github.io/projects/ipem-nb-iot/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://ditronix.github.io/projects/ipem-nb-iot/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36A-firmware-example-values)
+- [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-nb-iot/ATM90E36-Registers)
+
 <!-- ditronix-code-index -->
 ## Example index
 
