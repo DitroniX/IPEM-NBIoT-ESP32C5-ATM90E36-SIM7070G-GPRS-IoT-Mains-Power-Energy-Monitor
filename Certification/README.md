@@ -6,25 +6,29 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 [IPEM NB-IoT documentation](https://ditronix.github.io/projects/ipem-nb-iot/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
 
-## Europe (CE)
+## RF Module Certification
+
+These reports cover the named radio modules and the tests identified in each report.
+
+### Europe (CE)
 
 **United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
 
 - [ESP32-C5-WROOM-1 CE Certification](ESP32-C5-WROOM-1%20CE%20Certification.pdf)
 - [SIM7070G&amp;SIM7070G-PCIE CE RED Evaluation Certificate 2020](SIM7070G%26amp%3BSIM7070G-PCIE_CE_RED%20Evaluation%20Certificate_2020.pdf)
 
-## United States (FCC)
+### United States (FCC)
 
 - [2.4G ESP32-C5-WROOM-1 FCC Certification](2.4G%20ESP32-C5-WROOM-1%20FCC%20Certification.pdf)
 - [5G ESP32-C5-WROOM-1 FCC Certification](5G%20ESP32-C5-WROOM-1%20FCC%20Certification.pdf)
 - [ESP32-C5-WROOM-1U FCC 2.4 G](ESP32-C5-WROOM-1U%20FCC%202.4%20G.pdf)
 - [ESP32-C5-WROOM-1U FCC 5G](ESP32-C5-WROOM-1U%20FCC%205G.pdf)
 
-## Canada (IC / ISED)
+### Canada (IC / ISED)
 
 - [ESP32-C5-WROOM-1 IC Certification](ESP32-C5-WROOM-1%20IC%20Certification.pdf)
 
-## Other regional documents
+### Other regional documents
 
 - [ESP32-C5-WROOM-1 MIC 2412～2472MHz](ESP32-C5-WROOM-1%20MIC%202412%EF%BD%9E2472MHz.pdf)
 - [ESP32-C5-WROOM-1 MIC 2484MHz](ESP32-C5-WROOM-1%20MIC%202484MHz.pdf)
@@ -40,6 +44,12 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [SIM7070G Telec 20-1492 Certificate 2020](SIM7070G_Telec_20-1492_Certificate_2020.pdf)
 - [SIM7070G Telec 20-1493 Certificate 2020](SIM7070G_Telec_20-1493_Certificate_2020.pdf)
 
+### Other certification PDFs module reports
+
+- [ESP32-C5-WROOM-1 ANATEL](ESP32-C5-WROOM-1%20ANATEL.pdf)
+- [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
+- [SIM7070G&amp;SIM7070G-PCIE IC Grant 2020](SIM7070G%26amp%3BSIM7070G-PCIE_IC_Grant_2020.pdf)
+
 ## Wireless programme and interoperability records
 
 - [ESP32-C5 modules BQB certificaiton - Qualified Product Details](ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
@@ -50,14 +60,11 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [25092203-0 Espressif ESP32-C5-WROOM-1U 19 CRT](25092203-0_Espressif_ESP32-C5-WROOM-1U_19_CRT.pdf)
 - [Critical Safety Certification](Critical%20Safety%20Certification.pdf)
 - [Environmental Compliance Declaration for Espressif Products](Environmental%20Compliance%20Declaration%20for%20Espressif%20Products.pdf)
-- [ESP32-C5-WROOM-1 ANATEL](ESP32-C5-WROOM-1%20ANATEL.pdf)
 - [ESP32-C5-WROOM-1U KCC](ESP32-C5-WROOM-1U%20KCC.pdf)
-- [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
 - [EU Declaration of Conformity for Espressif Modules and Development Boards](EU%20Declaration%20of%20Conformity%20for%20Espressif%20Modules%20and%20Development%20Boards.pdf)
 - [Microchip REACH Statement](Microchip_REACH_Statement.pdf)
 - [Microchip RoHS Certificate](Microchip_RoHS_Certificate.pdf)
 - [SIM7070-PCIE Series SPEC EN 20240709](SIM7070-PCIE_Series_SPEC_EN_20240709.pdf)
-- [SIM7070G&amp;SIM7070G-PCIE IC Grant 2020](SIM7070G%26amp%3BSIM7070G-PCIE_IC_Grant_2020.pdf)
 - [SIM7070G,SIM7070G-PCIE ROHS Test Report 20200114](SIM7070G%2CSIM7070G-PCIE%20ROHS%20Test%20Report_20200114.pdf)
 - [SIM7070G-HP REACH Test Report 2024](SIM7070G-HP_REACH_Test%20Report_2024.pdf)
 - [SIM7070G-HP RoHS Test Report 2024](SIM7070G-HP_RoHS_Test%20Report_2024.pdf)
