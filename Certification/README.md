@@ -50,7 +50,14 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
 - [SIM7070G&amp;SIM7070G-PCIE IC Grant 2020](SIM7070G%26amp%3BSIM7070G-PCIE_IC_Grant_2020.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32-C5 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32c5/development_stage/rf_test_guide/rf_test_guide.html)
+- [SIM7070G cellular RF test references](https://docs.ditronix.net/code/rf-test-tools/#sim7070g)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP32-C5 modules BQB certificaiton - Qualified Product Details](ESP32-C5%20modules%20BQB%20certificaiton%20-%20Qualified%20Product%20Details.pdf)
 - [ESP32-C5-WROOM-1U WFA](ESP32-C5-WROOM-1U%20WFA.pdf)
