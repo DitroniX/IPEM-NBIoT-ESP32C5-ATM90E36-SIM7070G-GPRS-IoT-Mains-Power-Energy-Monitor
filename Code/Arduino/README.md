@@ -1,3 +1,7 @@
+## Getting started
+
+Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
+
 # IPEM NBIoT | ESP32C5 ATM90E36 SIM7070G GPRS IoT Mains Power Energy Monitor
 
 ## Reference documents
