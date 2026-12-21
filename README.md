@@ -92,7 +92,7 @@ Firmware is typically developed for example, using Arduino IDE, PlatformIO (VS C
 
 The  **RS485**  port allows interfacing to other local or remote sensors and monitors.
 
-Using the  [RS485 interface](https://ditronix.github.io/projects/ipem-plus/RS%E2%80%90485.html), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple  **IPEM NB-IoT**  boards, and other RS485 devices, could sit on the same multi-point network.
+Using the  [RS485 interface](https://ditronix.github.io/projects/ipem-plus/RS-485.html), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple  **IPEM NB-IoT**  boards, and other RS485 devices, could sit on the same multi-point network.
 
 
 ### Configuration and Functionality
