@@ -8,24 +8,24 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-nb-iot/)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-nb-iot/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
-![IPEM NBIoT Preview](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20NBIoT-%20Overview.png)
+![IPEM NBIoT Preview](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20NBIoT-%20Overview.png)
 
-![IPEM NB-IoT prototype board](Datasheets%20and%20Information/IPEM%20NB-IoT%20Proto.png)
+![IPEM NB-IoT prototype board](Images/IPEM%20NB-IoT%20Proto.png)
 
 [Learn more about NB-IoT](https://ditronix.github.io/projects/ipem-nb-iot/What-is-NB%E2%80%90IoT.html)
 
-![LTE-M NB-IoT ](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/LTE-M%20NB-IoT%20Logo.png)
+![LTE-M NB-IoT ](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/LTE-M%20NB-IoT%20Logo.png)
 
 ## Welcome to IPEM NB-IoT
 
 The new **IPEM NB-IoT** STEM board has arrived and in final test.
-![IPEM NB-IoT Pre-Production](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20NB-IoT%20Proto.png)
+![IPEM NB-IoT Pre-Production](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20NB-IoT%20Proto.png)
 
 **IPEM NB-IoT**  is a self-contained, powerful ATM90E36 based, Smart Home and Industry Automation, Real-Time  [Mains Power Energy Monitor](https://ditronix.github.io/projects/ipem-nb-iot/What-is-NB%E2%80%90IoT.html)  Board, and Kit. No soldering required.
 
@@ -251,8 +251,8 @@ Check the DitroniX website for IPEM NB-IoT board availability and compatible acc
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Datasheets and information](Documents/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](Documents/Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
 | [Project wiki](https://ditronix.github.io/projects/ipem-nb-iot/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
@@ -272,3 +272,11 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Repository folders
+
+- [Code](Code/) — firmware and examples.
+- [Documents](Documents/) — schematics, datasheets, guides, diagrams, jumper illustrations and certification.
+- [Images](Images/) — product photographs and branding.
+
+The Wiki and documentation website use the shared files in this repository.

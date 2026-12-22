@@ -78,13 +78,7 @@ The Single Phase jumpers are inserted, so the 12V AC voltage on input one, is al
 
 ## **Jumpers**
 
-It is important to ensure the 2mm jumpers are inserted as shown below.
-
-[Jumper Positions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations)
-
-The [Single Phase](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Jumper-Configurations#single-phase) is the ideal default baseline for your testing.
-
-  
+Check the jumper configuration for your board revision before running this firmware. Use the [schematic diagrams](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Schematic-Diagrams) and [board devices and functions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions) references.
 
 ## **The Code**
 
@@ -94,7 +88,7 @@ The code is developed using PlatformIO.
 
 Launch PlatformIO and open the FLiX Lite folder found in the code direcrtory.
 
-Platform IO setup information can be found in the [Wiki](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/wiki/PlatformIO-ESP32-C5)
+For the available examples and build workflow, see the [PlatformIO overview](https://docs.ditronix.net/code/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/Code/PlatformIO/).
  
 
 ## **Options**
@@ -185,8 +179,8 @@ During any development, the firmware is carefully tested on the range of support
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Code) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Datasheets%20and%20Information) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
+| [Datasheets and information](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Documents) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/tree/main/Documents/Certification) for project and component records | [Contact DitroniX](https://ditronix.net/pages/contact) |
 | [Project documentation](https://ditronix.github.io/projects/ipem-nb-iot/) · [Product brochure](https://ditronix.github.io/projects/ipem-nb-iot/brochure/) | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
