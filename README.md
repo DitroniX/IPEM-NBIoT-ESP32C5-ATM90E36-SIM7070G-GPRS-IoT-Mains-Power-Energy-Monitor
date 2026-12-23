@@ -1,10 +1,26 @@
 # IPEM NBIoT | ESP32C5 ATM90E36 SIM7070G GPRS IoT LTE-M GNSS Mains Power Energy Monitor
 
+<!-- ditronix-project-overview -->
+IPEM NB-IoT combines ESP32-C5 and ATM90E36 energy monitoring with a SIM7070G cellular modem for installations needing remote connectivity.
+<!-- /ditronix-project-overview -->
+
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/ipem-nb-iot/) · [Code docs](https://docs.ditronix.net/code/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/) · [Board devices](https://docs.ditronix.net/projects/ipem-nb-iot/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-nb-iot/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/ipem-nb-iot/Updates) · [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Metering | ATM90E36 voltage, current, power and energy measurements. |
+| Cellular | SIM7070G supports NB-IoT, LTE-M and GPRS, subject to network availability. |
+| Local interfaces | RS-485 and SPI/I²C display expansion. |
+| Sensors | CT clamp or Rogowski inputs with installation-specific configuration. |
+| Development | Firmware examples and board setup guides. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## Reference documents
 
