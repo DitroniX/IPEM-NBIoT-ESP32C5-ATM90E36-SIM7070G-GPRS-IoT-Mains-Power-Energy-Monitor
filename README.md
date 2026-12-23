@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipem-nb-iot/) · [Code docs](https://docs.ditronix.net/code/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/) · [Board devices](https://docs.ditronix.net/projects/ipem-nb-iot/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-nb-iot/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipem-nb-iot/) · [Code docs](https://docs.ditronix.net/code/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/) · [Board devices](https://docs.ditronix.net/projects/ipem-nb-iot/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-nb-iot/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/ipem-nb-iot/Updates) · [Discussions](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
@@ -15,7 +15,6 @@
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
 ![IPEM NBIoT Preview](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20NBIoT-%20Overview.png)
 
